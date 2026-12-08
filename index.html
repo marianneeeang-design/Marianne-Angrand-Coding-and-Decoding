@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html> 
+         <head>
+                <link href="CSS.css" rel="stylesheet">
+
+                 <title> Journalism Work </title>
+                 <meta charset="utf-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                <script>
+   function Createx() {
+      document.cookie = "x=5";
+    }
+
+    function SeeAllCookies() {
+      alert(document.cookie);
+    }
+
+    function Seex() {
+      alert(GetCookie("x"));
+    }
+
+    function GetCookie(nom) {
+      nom = nom + "=";
+      var liste = document.cookie.split(';');
+      for (var i = 0; i < liste.length; i++) {
+        var c = liste[i];
+        while (c.charAt(0) == ' ') c = c.substring(1, c.length);
+        if (c.indexOf(nom) == 0) return c.substring(nom.length, c.length);
+      }
+      return null;
+    }
+
+    function Answer(question, choice) {
+      let answers = document.querySelectorAll("." + question);
+      for (let i = 0; i < answers.length; i++) {
+        answers[i].style.display = "none";
+      }
+      document.getElementById(question + "-" + choice).style.display = "block";
+      document.cookie = question + "=" + choice;
+    }
+    </script>
+              </head>
+              <body>
+                        <h1 class=veryimportant>Marianne Angrand</h1>
+                        <h2>Journalism Work</h2>
+                        <nav>
+  <a href="Index.html">Home</a>
+  <a href="About.html">About</a>
+  <a href="Projects.html">Projects</a>
+  <a href="Contact.html">Contact</a>
+</nav>
+                   
+                     <meta name="author" content="Marianne Angrand">
+<bgcolor=#F6FA7F> 
+                  <i> <h1> Welcome on board </h1> </i>
+ <br> This site documents my journey as a journalist. </br>
+                        You can find here my different projects, my kind of journalism and my informations. <br>
+                        <p>
+
+<p>  <h2><i>Let's get to know each other !</i></h2>
+
+
+  <p> <h2> What kind of journalism do you enjoy reading the most? </h2></p>
+  <button onclick="Answer('q1', 'investigation')">Investigation</button>
+  <button onclick="Answer('q1', 'society')">Society &amp; Lifestyle</button>
+  <button onclick="Answer('q1', 'video')">Video reports</button>
+
+  <h5> <p id="q1-investigation" class="answer q1" style="display: none;"> Same here: investigative journalism is the field I want to work in after my master's, for news agencies abroad. </p> </h5> 
+  <h5> <p id="q1-society" class="answer q1" style="display: none;"> I write about societal topics too, from parenthood to fashion, for <a href=https://www.instagram.com/lefiltre.media/> <i>Le Filtre Média </i></a>, <a href=https://www.instagram.com/lefiltre.living/> <i> Le Filtre Living </i></a>  and <a href=https://www.instagram.com/lacachette.media/> <i> La Cachette. </i> </a> Go check it out ! </h5></p>
+  <h5> <p id="q1-video" class="answer q1" style="display: none;"> My first video report was about hot wine at the Christmas market of the Tuileries. You can read about it on the <a href="Projects.html">Projects</a> page. </h5> </p>
+
+                   <i> <h4> An aspiring journalist  </h4> </i>
+              <font size="4"> 
+              My name is Marianne Angrand. </b> <br>
+              This year, I am studying for the first time journalism, after years of dreaming of studying something I enjoy. <br>
+<p> 
+  I am currently a student of the English track Masters Global Journalism and Communication of the IFP of Assas Université. <br>
+<br> In this study-work masters, I am a journalist for a new group of media and I write articles on various societal topics, from parenthood to fashion. </br> 
+Since September 2026, I work for <a href=https://www.instagram.com/lefiltre.media/> <i> Le Filtre Média </i> </a>,  <a href=https://www.instagram.com/lefiltre.living/> <i> Le Filtre Living </i></a> and <a href=https://www.instagram.com/lacachette.media/> <i> La Cachette </i></a>. 
+<p>  
+
+            </font >
+<p>
+<p>
+<p>
+ <script src="footer.js"></script>
+
+</body>
+
+</html>
